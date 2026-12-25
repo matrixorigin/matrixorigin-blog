@@ -27,7 +27,7 @@ When the same questions were posed over a knowledge graph representation, accura
 | --- | --- | --- | --- |
 | GPT-4 directly on SQL (zero-shot) | 16.7% | 83.3% | <sup>[1]</sup> |
 | Querying a knowledge graph (zero-shot) | 54.2% | 45.8% | <sup>[1]</sup> |
-| Knowledge graph + ontology check + LLM repair | 72.55% | Not reported separately | <sup>[2]</sup> |
+| Knowledge graph + ontology check + LLM repair | 72.55% | 19.44% (another 8% returned unknown) | <sup>[2]</sup> |
 
 Both studies are preprints covering one industry and one database, so they indicate direction rather than general conclusions.
 

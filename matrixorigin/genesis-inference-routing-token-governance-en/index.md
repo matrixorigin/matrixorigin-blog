@@ -23,7 +23,7 @@ The premise of this logic is that task characteristics can be identified. If the
 
 FrugalGPT uses a cascade strategy: it calls a cheaper model first and calls an expensive model only when necessary. In its reported experiments, matched against the best single model's performance, the cost savings were 98.3%, 73.3% and 59.2% respectively <sup>[1]</sup>.
 
-RouteLLM, presented at ICLR 2025, trains routers on preference data. It reduces cost by more than 2 times on benchmarks such as MT-Bench and MMLU, and keeps performance when strong and weak models are swapped at test time <sup>[2]</sup>. This suggests that routing ability can transfer to some extent.
+RouteLLM, presented at ICLR 2025, trains routers on preference data. The routers maintained performance when the strong and weak models were swapped at test time. At CPT(50%) and CPT(80%), the reported cost-saving ratios were 3.66× and 2.49× on MT-Bench, respectively, and 1.41× and 1.14× on MMLU <sup>[2]</sup>. This suggests that routing ability can transfer to some extent.
 
 vLLM shows that in existing inference systems, only 20.4% to 38.2% of KV cache memory stores actual token state; with better memory management, the throughput of the same hardware can rise to 2 to 4 times <sup>[3]</sup>. This indicates that cost governance concerns not only which model is chosen, but also the efficiency of inference itself.
 

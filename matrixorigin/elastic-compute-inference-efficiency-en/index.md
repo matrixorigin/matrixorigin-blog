@@ -23,12 +23,12 @@ Kwon and colleagues reported at SOSP 2023 that in existing serving systems only 
 
 ### Controlling cost at the call level
 
-In FrugalGPT, Chen and colleagues showed that cascading calls, which reserve expensive models for hard requests, can reduce cost markedly while maintaining performance, with savings of 59.2% to 98.3% on the datasets tested <sup>[2]</sup>. Ong and colleagues trained routers that reduced cost by more than 2 times on benchmarks such as MT-Bench and MMLU <sup>[3]</sup>.
+In FrugalGPT, Chen and colleagues showed that cascading calls, which reserve expensive models for hard requests, can reduce cost markedly while maintaining performance, with savings of 59.2% to 98.3% on the datasets tested <sup>[2]</sup>. Ong and colleagues evaluated model routing. At CPT(50%) and CPT(80%), the reported cost-saving ratios were 3.66× and 2.49× on MT-Bench, respectively, and 1.41× and 1.14× on MMLU <sup>[3]</sup>.
 
 | Cost source | Response | Reference |
 | --- | --- | --- |
 | Wasted memory | Improve memory management and batching | vLLM 2–4 times throughput <sup>[1]</sup> |
-| Unnecessary expensive calls | Cascading or routing | 59.2%–98.3% savings <sup>[2]</sup>; over 2 times <sup>[3]</sup> |
+| Unnecessary expensive calls | Cascading or routing | 59.2%–98.3% savings <sup>[2]</sup>; cost-saving ratios of 3.66× / 2.49× on MT-Bench and 1.41× / 1.14× on MMLU <sup>[3]</sup> |
 | Idle resources | Schedule elastically against load | Must be estimated on enterprise load |
 
 ### Evaluation method

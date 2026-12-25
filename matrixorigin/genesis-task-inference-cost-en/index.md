@@ -23,7 +23,7 @@ Genesis's value does not lie in replacing one particular model, but in providing
 
 A single task often involves several rounds of reasoning, repeated inputs, tool calls and retries. FrugalGPT notes that pricing structures differ widely across models, so the differences are magnified at large scale <sup>[1]</sup>. Comparing unit prices alone, however, ignores repetition and failure costs at the task level.
 
-RouteLLM, presented at ICLR 2025, trains routers on preference data. It reduces cost by more than 2 times on benchmarks such as MT-Bench and MMLU, and keeps performance when strong and weak models are swapped at test time <sup>[2]</sup>. Cost optimisation therefore depends on selection, not simply on lowering the price of one model.
+RouteLLM, presented at ICLR 2025, trains routers on preference data. The routers maintained performance when the strong and weak models were swapped at test time. At CPT(50%) and CPT(80%), the reported cost-saving ratios were 3.66× and 2.49× on MT-Bench, respectively, and 1.41× and 1.14× on MMLU <sup>[2]</sup>. Cost optimisation therefore depends on selection, not simply on lowering the price of one model.
 
 ### Indicators for measuring economics
 
