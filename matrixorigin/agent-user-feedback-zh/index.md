@@ -5,6 +5,7 @@ description: "用户反馈只有在经过脱敏、归因与独立验证之后，
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: agent-user-feedback-en
 ---

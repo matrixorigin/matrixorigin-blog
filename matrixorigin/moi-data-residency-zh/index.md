@@ -5,6 +5,7 @@ description: "MOI 支持在企业数据边界内运行，并提供权限管理�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   en: moi-data-residency-en
 ---

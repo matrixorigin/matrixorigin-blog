@@ -5,6 +5,7 @@ description: "In one sentence: Memoria is a persistent memory component for agen
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: memoria-and-rag-zh
 ---

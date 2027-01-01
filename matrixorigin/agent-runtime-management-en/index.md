@@ -5,6 +5,7 @@ description: "An enterprise runtime must manage state, external tools, resource 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: agent-runtime-management-zh
 ---

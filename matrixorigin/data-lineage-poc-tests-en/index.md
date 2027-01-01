@@ -5,6 +5,7 @@ description: "A theatre’s daily box office total is unchanged, yet income by s
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: data-lineage-poc-tests-zh
 ---

@@ -5,6 +5,7 @@ description: "The agent promises a free replacement for an excluded consumable. 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: enterprise-rag-platform-common-failures-zh
 ---

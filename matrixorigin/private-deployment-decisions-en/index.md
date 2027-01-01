@@ -5,6 +5,7 @@ description: "In one sentence: A decision on private deployment should rest on d
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   zh: private-deployment-decisions-zh
 ---

@@ -5,6 +5,7 @@ description: "An agent tells a customer that a motor has a three-year warranty. 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: document-traceability-acceptance-testing-zh
 ---

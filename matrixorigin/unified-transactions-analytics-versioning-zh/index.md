@@ -5,6 +5,7 @@ description: "一句话总结：事务处理、分析查询与数据版本管理
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: unified-transactions-analytics-versioning-en
 ---

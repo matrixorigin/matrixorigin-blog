@@ -5,6 +5,7 @@ description: "In one sentence: The move from demonstration to sustained operatio
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: enterprise-ai-long-term-operations-zh
 ---

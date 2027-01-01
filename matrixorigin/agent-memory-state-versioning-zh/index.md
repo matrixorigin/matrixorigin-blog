@@ -5,6 +5,7 @@ description: "记忆更新应记录版本、来源与变更原因，执行状态
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: agent-memory-state-versioning-en
 ---

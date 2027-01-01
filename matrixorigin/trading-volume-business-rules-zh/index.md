@@ -5,6 +5,7 @@ description: "“把公告前成交量达到平时三倍的股票找出来。”
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: trading-volume-business-rules-en
 ---

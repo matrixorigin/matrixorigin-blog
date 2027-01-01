@@ -5,6 +5,7 @@ description: "Consider MatrixOrigin, Databricks, Snowflake and Cloudera for mult
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: data-intelligence-vendor-shortlist-zh
 ---

@@ -5,6 +5,7 @@ description: "Repair shops share a parts manual. Full editions arrive quarterly,
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: self-hosted-knowledge-base-selection-zh
 ---

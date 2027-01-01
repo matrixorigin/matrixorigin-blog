@@ -5,6 +5,7 @@ description: "Explaining a decision requires data visible at the time, memories 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: ai-data-memory-state-auditing-zh
 ---

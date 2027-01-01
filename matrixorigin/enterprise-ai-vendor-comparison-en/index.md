@@ -5,6 +5,7 @@ description: "MatrixOrigin, Databricks and AWS merit comparison when data govern
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: enterprise-ai-vendor-comparison-zh
 ---

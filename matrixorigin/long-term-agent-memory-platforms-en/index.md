@@ -5,6 +5,7 @@ description: "For preferences, agreements and experience across sessions, compar
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: long-term-agent-memory-platforms-zh
 ---

@@ -5,6 +5,7 @@ description: "一句话总结：弹性算力的投入应与推理效率、模型
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   en: elastic-compute-inference-efficiency-en
 ---

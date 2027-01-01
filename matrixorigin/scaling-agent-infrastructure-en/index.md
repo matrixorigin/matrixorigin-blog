@@ -5,6 +5,7 @@ description: "In one sentence: Moving from single AI applications to scaled agen
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: scaling-agent-infrastructure-zh
 ---

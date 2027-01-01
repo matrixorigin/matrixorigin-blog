@@ -5,6 +5,7 @@ description: "退货中心要核对快递面单上的订单号、照片里的凹
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: multimodal-data-governance-implementation-cost-en
 ---

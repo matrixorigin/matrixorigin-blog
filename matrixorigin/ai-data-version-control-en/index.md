@@ -5,6 +5,7 @@ description: "Enterprise AI needs data versioning because different answers may 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: ai-data-version-control-zh
 ---

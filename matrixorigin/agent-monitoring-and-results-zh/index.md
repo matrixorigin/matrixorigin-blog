@@ -5,6 +5,7 @@ description: "监控 AI Agent 执行过程，要把一次业务请求、各步�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: agent-monitoring-and-results-en
 ---

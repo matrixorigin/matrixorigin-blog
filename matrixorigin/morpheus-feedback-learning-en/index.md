@@ -5,6 +5,7 @@ description: "In one sentence: Continuous learning for agents should rely on rel
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: morpheus-feedback-learning-zh
 ---

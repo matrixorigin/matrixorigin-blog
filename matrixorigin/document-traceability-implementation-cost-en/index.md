@@ -5,6 +5,7 @@ description: "A customer asks whether a machine still qualifies for free repairs
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: document-traceability-implementation-cost-zh
 ---

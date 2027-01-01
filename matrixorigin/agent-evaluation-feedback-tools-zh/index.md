@@ -5,6 +5,7 @@ description: "支持智能体评测与迭代的工具应同时具备运行追踪
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: agent-evaluation-feedback-tools-en
 ---

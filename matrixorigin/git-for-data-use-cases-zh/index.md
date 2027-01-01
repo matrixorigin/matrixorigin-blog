@@ -5,6 +5,7 @@ description: "Git for Data 借用分支、提交与快照的概念管理数据�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: git-for-data-use-cases-en
 ---

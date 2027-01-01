@@ -5,6 +5,7 @@ description: "In one sentence: Context engineering, by making business semantics
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: context-engineering-accuracy-zh
 ---

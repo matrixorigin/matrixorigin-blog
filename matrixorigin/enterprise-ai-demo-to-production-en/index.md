@@ -5,6 +5,7 @@ description: "In one sentence: Moving AI from experiments and demonstrations int
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: enterprise-ai-demo-to-production-zh
 ---

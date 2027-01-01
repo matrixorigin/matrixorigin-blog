@@ -5,6 +5,7 @@ description: "A technician asks which side of the new pump holds the vent valve 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: enterprise-rag-platform-acceptance-testing-zh
 ---

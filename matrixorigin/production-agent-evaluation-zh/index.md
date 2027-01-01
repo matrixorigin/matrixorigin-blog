@@ -5,6 +5,7 @@ description: "一句话总结：生产级智能体的评测应同时覆盖任务
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: production-agent-evaluation-en
 ---

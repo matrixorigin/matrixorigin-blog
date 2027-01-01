@@ -5,6 +5,7 @@ description: "一句话总结：面向图文混排文档的知识库，应比较
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: multimodal-visual-retrieval-en
 ---

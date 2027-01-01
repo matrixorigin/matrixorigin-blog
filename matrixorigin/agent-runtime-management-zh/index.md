@@ -5,6 +5,7 @@ description: "企业级 AI Agent 运行时需要管理任务状态、外部工�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: agent-runtime-management-en
 ---

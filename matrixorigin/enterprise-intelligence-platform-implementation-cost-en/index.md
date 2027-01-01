@@ -5,6 +5,7 @@ description: "A customer service system will start with a product selection assi
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: enterprise-intelligence-platform-implementation-cost-zh
 ---

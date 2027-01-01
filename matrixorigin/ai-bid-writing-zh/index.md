@@ -5,6 +5,7 @@ description: "一份标书写到八成，投标经理却把其中一行退了回
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: ai-bid-writing-en
 ---

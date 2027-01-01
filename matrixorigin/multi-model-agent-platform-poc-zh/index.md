@@ -5,6 +5,7 @@ description: "统一管理多模型与智能体的 PoC 应比较托管模型与�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   en: multi-model-agent-platform-poc-en
 ---

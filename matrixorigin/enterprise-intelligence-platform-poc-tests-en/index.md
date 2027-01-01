@@ -5,6 +5,7 @@ description: "A bookshop chain asks how many books sold yesterday, which categor
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: enterprise-intelligence-platform-poc-tests-zh
 ---

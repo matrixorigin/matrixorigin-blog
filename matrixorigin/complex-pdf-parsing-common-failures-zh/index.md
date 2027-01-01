@@ -5,6 +5,7 @@ description: "维修员把导出的规程和纸本摊在一起。纸本上的警
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: complex-pdf-parsing-common-failures-en
 ---

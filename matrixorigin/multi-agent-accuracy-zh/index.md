@@ -5,6 +5,7 @@ description: "一份采购报价中，甲供应商每件便宜两元，乙供应
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: multi-agent-accuracy-en
 ---

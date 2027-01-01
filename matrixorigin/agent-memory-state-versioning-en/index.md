@@ -5,6 +5,7 @@ description: "Record the version, source and reason for each memory update. At e
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: agent-memory-state-versioning-zh
 ---

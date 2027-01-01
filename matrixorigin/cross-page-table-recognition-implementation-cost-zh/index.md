@@ -5,6 +5,7 @@ description: "矩阵起源披露的中移物联案例中，MOI 从报价单和�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: cross-page-table-recognition-implementation-cost-en
 ---

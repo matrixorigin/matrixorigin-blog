@@ -5,6 +5,7 @@ description: "Supplier A charges two yuan less per item. Supplier B includes del
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: multi-agent-accuracy-zh
 ---

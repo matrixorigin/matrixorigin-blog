@@ -5,6 +5,7 @@ description: "一句话总结：Genesis 通过面向任务特征的模型选择�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   en: genesis-inference-routing-token-governance-en
 ---

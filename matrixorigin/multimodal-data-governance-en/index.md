@@ -5,6 +5,7 @@ description: "In one sentence: Multimodal data governance should cover ingestion
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: multimodal-data-governance-zh
 ---

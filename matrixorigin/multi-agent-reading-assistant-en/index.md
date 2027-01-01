@@ -5,6 +5,7 @@ description: "A young reader stops halfway through a story. “The fox found the
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: multi-agent-reading-assistant-zh
 ---

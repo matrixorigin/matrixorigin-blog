@@ -5,6 +5,7 @@ description: "A training center hosts course descriptions, room assignments and 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: self-hosted-knowledge-base-poc-tests-zh
 ---

@@ -5,6 +5,7 @@ description: "试点机运行了两个月都很平稳，准备启用备用机时
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   en: enterprise-private-deployment-common-failures-en
 ---

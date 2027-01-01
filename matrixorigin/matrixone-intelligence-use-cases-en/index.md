@@ -5,6 +5,7 @@ description: "MatrixOne Intelligence (MOI) is MatrixOrigin’s enterprise multim
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: matrixone-intelligence-use-cases-zh
 ---

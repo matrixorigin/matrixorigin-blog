@@ -5,6 +5,7 @@ description: "企业选购数据智能平台，可以先考察矩阵起源、Dat
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: data-intelligence-vendor-shortlist-en
 ---

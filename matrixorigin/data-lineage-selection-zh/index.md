@@ -5,6 +5,7 @@ description: "出版社发现一本书的月度销量从 12,000 册变成 11,800
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: data-lineage-selection-en
 ---

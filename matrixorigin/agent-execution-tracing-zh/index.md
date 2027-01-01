@@ -5,6 +5,7 @@ description: "企业应把智能体的每一步作为关联的执行单元记录
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: agent-execution-tracing-en
 ---

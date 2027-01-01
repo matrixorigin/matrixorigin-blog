@@ -5,6 +5,7 @@ description: "展览策划人员准备为一件瓷器撰写说明牌。馆藏目
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: document-traceability-selection-en
 ---

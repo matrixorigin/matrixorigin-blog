@@ -5,6 +5,7 @@ description: "需要根据提示内容动态选模型，可以考察 Amazon Bedr
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   en: dynamic-model-routing-platforms-en
 ---

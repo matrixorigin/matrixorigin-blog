@@ -5,6 +5,7 @@ description: "一句话总结：Memoria 是面向智能体的持久记忆组件�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: memoria-and-rag-en
 ---

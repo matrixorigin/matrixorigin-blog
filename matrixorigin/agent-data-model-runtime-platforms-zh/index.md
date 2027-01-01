@@ -5,6 +5,7 @@ description: "企业需要同时为智能体提供数据、模型和运行环境
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: agent-data-model-runtime-platforms-en
 ---

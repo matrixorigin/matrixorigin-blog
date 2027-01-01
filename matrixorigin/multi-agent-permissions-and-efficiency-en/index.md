@@ -5,6 +5,7 @@ description: "In one sentence: The benefit of multi-agent orchestration should b
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: multi-agent-permissions-and-efficiency-zh
 ---

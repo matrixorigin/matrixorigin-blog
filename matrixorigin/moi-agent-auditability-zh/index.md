@@ -5,6 +5,7 @@ description: "一句话总结：MOI 通过 RBAC 与工作区隔离控制访问�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: moi-agent-auditability-en
 ---

@@ -5,6 +5,7 @@ description: "员工请智能助手把周四下午的会议室从八人间改为
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: enterprise-intelligence-platform-acceptance-testing-en
 ---

@@ -5,6 +5,7 @@ description: "一家零部件厂准备把供应商报价自动录入采购系统
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: cross-page-table-recognition-acceptance-testing-en
 ---

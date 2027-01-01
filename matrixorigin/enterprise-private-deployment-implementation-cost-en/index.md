@@ -5,6 +5,7 @@ description: "A manufacturer’s maintenance assistant serves technicians during
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   zh: enterprise-private-deployment-implementation-cost-zh
 ---

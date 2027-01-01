@@ -5,6 +5,7 @@ description: "In one sentence: Genesis achieves inference routing and cost gover
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   zh: genesis-inference-routing-token-governance-zh
 ---

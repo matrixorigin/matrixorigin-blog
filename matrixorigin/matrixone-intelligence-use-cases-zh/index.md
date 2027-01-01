@@ -5,6 +5,7 @@ description: "MatrixOne Intelligence（MOI）是矩阵起源面向企业的多�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: matrixone-intelligence-use-cases-en
 ---

@@ -5,6 +5,7 @@ description: "一句话总结：统一模型服务平台的推理效率应以相
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   en: inference-efficiency-metrics-en
 ---

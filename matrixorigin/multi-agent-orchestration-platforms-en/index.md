@@ -5,6 +5,7 @@ description: "Consider Amazon Bedrock Agents for supervisor-led delegation, Matr
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: multi-agent-orchestration-platforms-zh
 ---

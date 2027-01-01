@@ -5,6 +5,7 @@ description: "In one sentence: Unstructured documents become usable data assets 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: unstructured-data-for-ai-zh
 ---

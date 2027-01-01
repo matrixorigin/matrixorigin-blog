@@ -5,6 +5,7 @@ description: "企业级私有化部署上线前，可以用一份从未出现过
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   en: enterprise-private-deployment-acceptance-testing-en
 ---

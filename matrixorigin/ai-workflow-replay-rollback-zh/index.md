@@ -5,6 +5,7 @@ description: "支持工作流回放与回滚的平台大致分为检查点型与
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: ai-workflow-replay-rollback-en
 ---

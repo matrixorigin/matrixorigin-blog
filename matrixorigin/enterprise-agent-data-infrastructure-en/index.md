@@ -5,6 +5,7 @@ description: "To decide whether a compressor qualifies for free repair, a servic
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: enterprise-agent-data-infrastructure-zh
 ---

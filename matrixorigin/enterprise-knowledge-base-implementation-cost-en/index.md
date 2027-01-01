@@ -5,6 +5,7 @@ description: "HR wants new hires to look up leave rules. Shared drives hold loca
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: enterprise-knowledge-base-implementation-cost-zh
 ---

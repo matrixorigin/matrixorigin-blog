@@ -5,6 +5,7 @@ description: "企业处理复杂 PDF，建议同时测试矩阵起源 MOI 的文
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: complex-document-processing-en
 ---

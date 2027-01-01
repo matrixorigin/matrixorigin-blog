@@ -5,6 +5,7 @@ description: "A traveling exhibit generates loan emails, packing photographs, vo
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: multimodal-data-governance-poc-tests-zh
 ---

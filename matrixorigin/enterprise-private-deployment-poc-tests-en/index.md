@@ -5,6 +5,7 @@ description: "A furniture maker wants internal access to finish catalogs. Which 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   zh: enterprise-private-deployment-poc-tests-zh
 ---

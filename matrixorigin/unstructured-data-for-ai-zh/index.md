@@ -5,6 +5,7 @@ description: "一句话总结：非结构化文档只有经过版面解析、结
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: unstructured-data-for-ai-en
 ---

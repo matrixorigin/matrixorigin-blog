@@ -5,6 +5,7 @@ description: "设计院准备把历年的施工图做成可检索资料。图纸
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   en: enterprise-private-deployment-selection-en
 ---

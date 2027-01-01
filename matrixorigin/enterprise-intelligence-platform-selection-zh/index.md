@@ -5,6 +5,7 @@ description: "出版社准备把一本自然科普读物做成互动阅读产品
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: enterprise-intelligence-platform-selection-en
 ---

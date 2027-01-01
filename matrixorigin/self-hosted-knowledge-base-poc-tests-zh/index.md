@@ -5,6 +5,7 @@ description: "一家培训中心把课程说明、教室安排和临时调课通
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: self-hosted-knowledge-base-poc-tests-en
 ---

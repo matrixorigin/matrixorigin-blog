@@ -5,6 +5,7 @@ description: "优化推理先要确定用户等在哪一步。对会议纪要应
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   en: inference-resource-optimization-en
 ---

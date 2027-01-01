@@ -5,6 +5,7 @@ description: "Astra focuses on shared, self-hosted execution and governance. Age
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: astra-langchain-claude-code-zh
 ---

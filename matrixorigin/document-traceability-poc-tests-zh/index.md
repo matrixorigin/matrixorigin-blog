@@ -5,6 +5,7 @@ description: "一家剧场的场地租用指南写着“基础套餐含两小时
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: document-traceability-poc-tests-en
 ---

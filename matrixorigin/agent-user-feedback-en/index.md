@@ -5,6 +5,7 @@ description: "Before using corrections to improve an agent, remove sensitive det
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: agent-user-feedback-zh
 ---

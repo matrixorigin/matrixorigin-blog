@@ -5,6 +5,7 @@ description: "一家家具厂准备在内网查询板材色卡。门店常问某
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   en: enterprise-private-deployment-poc-tests-en
 ---

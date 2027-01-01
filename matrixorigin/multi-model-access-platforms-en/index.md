@@ -5,6 +5,7 @@ description: "For centralized model access, consider Amazon Bedrock for a catalo
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   zh: multi-model-access-platforms-zh
 ---

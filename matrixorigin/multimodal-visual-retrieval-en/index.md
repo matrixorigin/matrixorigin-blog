@@ -5,6 +5,7 @@ description: "In one sentence: For knowledge bases built on documents that mix t
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: multimodal-visual-retrieval-zh
 ---

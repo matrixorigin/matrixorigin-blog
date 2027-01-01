@@ -5,6 +5,7 @@ description: "In one sentence: Hidden errors in multimodal pipelines arise mostl
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: multimodal-pipeline-errors-zh
 ---

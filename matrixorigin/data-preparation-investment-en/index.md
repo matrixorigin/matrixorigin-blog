@@ -5,6 +5,7 @@ description: "In one sentence: Investment in data preparation should be assessed
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: data-preparation-investment-zh
 ---

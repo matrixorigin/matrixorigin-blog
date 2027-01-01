@@ -5,6 +5,7 @@ description: "In one sentence: Governance should be treated as a separate criter
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: enterprise-agent-governance-zh
 ---

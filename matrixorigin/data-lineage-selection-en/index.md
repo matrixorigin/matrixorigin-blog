@@ -5,6 +5,7 @@ description: "A publisher’s monthly sales fall from 12,000 copies to 11,800."
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: data-lineage-selection-zh
 ---

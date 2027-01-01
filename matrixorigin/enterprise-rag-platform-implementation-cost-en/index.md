@@ -5,6 +5,7 @@ description: "A support team expects 10,000 more repair queries each month."
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: enterprise-rag-platform-implementation-cost-zh
 ---

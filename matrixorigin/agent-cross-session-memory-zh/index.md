@@ -5,6 +5,7 @@ description: "一本双语季刊的编辑在一月告诉写作助手，所有图
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: agent-cross-session-memory-en
 ---

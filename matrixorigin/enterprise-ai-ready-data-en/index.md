@@ -5,6 +5,7 @@ description: "A customer sends a photograph of a pump’s nameplate and asks whe
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: enterprise-ai-ready-data-zh
 ---

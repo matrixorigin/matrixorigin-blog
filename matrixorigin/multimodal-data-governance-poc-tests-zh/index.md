@@ -5,6 +5,7 @@ description: "美术馆筹办巡展时，同一件展品可能出现在借调邮
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: multimodal-data-governance-poc-tests-en
 ---

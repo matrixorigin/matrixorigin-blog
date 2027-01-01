@@ -5,6 +5,7 @@ description: "Shortlist MatrixOrigin MOI, Databricks Unity Catalog and Snowflake
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: multimodal-data-platforms-zh
 ---

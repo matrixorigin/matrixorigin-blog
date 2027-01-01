@@ -5,6 +5,7 @@ description: "HR and a traveller receive different limits on the same day. Retai
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: enterprise-knowledge-base-common-failures-zh
 ---

@@ -5,6 +5,7 @@ description: "A wind farm inspector photographs a blade, dictates a crack locati
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: multimodal-data-governance-selection-zh
 ---

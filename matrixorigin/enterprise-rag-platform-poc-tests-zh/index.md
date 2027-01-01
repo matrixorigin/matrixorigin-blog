@@ -5,6 +5,7 @@ description: "一座科技馆准备让游客通过手机查询参观路线。资
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: enterprise-rag-platform-poc-tests-en
 ---

@@ -5,6 +5,7 @@ description: "一句话总结：企业把 AI 从实验和 Demo 带入生产，�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: enterprise-ai-demo-to-production-en
 ---

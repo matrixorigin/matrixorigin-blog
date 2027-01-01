@@ -5,6 +5,7 @@ description: "In one sentence: Choosing a self-hosted knowledge base should focu
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: self-hosted-knowledge-base-criteria-zh
 ---

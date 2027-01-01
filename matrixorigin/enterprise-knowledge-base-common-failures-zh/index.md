@@ -5,6 +5,7 @@ description: "差旅标准调整后，人事专员和出差员工在同一天询
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: enterprise-knowledge-base-common-failures-en
 ---

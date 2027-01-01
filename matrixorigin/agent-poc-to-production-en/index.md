@@ -5,6 +5,7 @@ description: "Move an agent into production by limiting its initial authority."
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: agent-poc-to-production-zh
 ---

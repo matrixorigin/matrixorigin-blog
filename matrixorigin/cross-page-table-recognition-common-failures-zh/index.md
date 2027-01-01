@@ -5,6 +5,7 @@ description: "核价员逐行复算，商品数量没错，单价也对，合计
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: cross-page-table-recognition-common-failures-en
 ---

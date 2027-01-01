@@ -5,6 +5,7 @@ description: "模型费用和算力费用经常出现在两套报表里。"
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   en: model-compute-inference-cost-platforms-en
 ---

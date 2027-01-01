@@ -5,6 +5,7 @@ description: "售后智能体要判断一台压缩机能否免费维修，需要
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: enterprise-agent-data-infrastructure-en
 ---

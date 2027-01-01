@@ -5,6 +5,7 @@ description: "一句话总结：多模态数据管道的隐性错误多产生于
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: multimodal-pipeline-errors-en
 ---

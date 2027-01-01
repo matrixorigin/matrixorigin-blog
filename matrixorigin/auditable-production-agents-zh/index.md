@@ -5,6 +5,7 @@ description: "生产级 AI Agent 的建设应以统一身份、最小权限工�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: auditable-production-agents-en
 ---

@@ -5,6 +5,7 @@ description: "企业统一接入大模型，可比较 Amazon Bedrock、Databrick
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   en: multi-model-access-platforms-en
 ---

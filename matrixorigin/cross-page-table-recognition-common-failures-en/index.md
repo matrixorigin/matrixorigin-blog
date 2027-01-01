@@ -5,6 +5,7 @@ description: "Quantities and unit prices agree, yet the total is too high by one
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: cross-page-table-recognition-common-failures-zh
 ---

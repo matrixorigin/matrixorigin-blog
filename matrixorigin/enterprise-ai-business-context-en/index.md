@@ -5,6 +5,7 @@ description: "At a Monday meeting, an assistant reports RMB 120,000 in sales of 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: enterprise-ai-business-context-zh
 ---

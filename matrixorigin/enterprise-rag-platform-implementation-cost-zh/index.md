@@ -5,6 +5,7 @@ description: "技术支持团队想知道，每月多接一万次维修咨询要
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: enterprise-rag-platform-implementation-cost-en
 ---

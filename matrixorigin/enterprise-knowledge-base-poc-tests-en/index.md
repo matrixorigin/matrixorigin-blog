@@ -5,6 +5,7 @@ description: "A reader wants a book for two more weeks. Eligibility depends on c
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: enterprise-knowledge-base-poc-tests-zh
 ---

@@ -5,6 +5,7 @@ description: "一本建筑设计图册里，平面图占去半页，右侧是一
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: complex-pdf-parsing-selection-en
 ---

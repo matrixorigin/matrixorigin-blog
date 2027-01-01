@@ -5,6 +5,7 @@ description: "After two stable months, installation on a standby host stalls on 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   zh: enterprise-private-deployment-common-failures-zh
 ---

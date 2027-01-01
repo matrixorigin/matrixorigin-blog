@@ -5,6 +5,7 @@ description: "销售主管发现，昨天导出的华东区销量与今天重算
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: data-lineage-implementation-cost-en
 ---

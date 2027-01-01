@@ -5,6 +5,7 @@ description: "一句话总结：通过 MCP 为编码助手加上长期记忆，�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: mcp-memory-cursor-claude-code-en
 ---

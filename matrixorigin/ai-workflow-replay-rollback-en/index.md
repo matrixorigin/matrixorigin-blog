@@ -5,6 +5,7 @@ description: "Workflow platforms typically support replay through checkpoints or
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: ai-workflow-replay-rollback-zh
 ---

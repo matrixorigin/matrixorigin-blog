@@ -5,6 +5,7 @@ description: "客户发来一张旧接头的照片，询问新型号能否直接
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: enterprise-rag-platform-selection-en
 ---

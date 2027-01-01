@@ -5,6 +5,7 @@ description: "An AI pipeline must continually turn incoming material into search
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: ai-data-pipelines-zh
 ---

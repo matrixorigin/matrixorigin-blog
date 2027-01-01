@@ -5,6 +5,7 @@ description: "In one sentence: Integrated AI infrastructure offers clear benefit
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: integrated-vs-modular-infrastructure-zh
 ---

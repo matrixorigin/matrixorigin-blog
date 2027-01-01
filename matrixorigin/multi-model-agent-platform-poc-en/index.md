@@ -5,6 +5,7 @@ description: "A proof of concept should compare managed model and runtime servic
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   zh: multi-model-agent-platform-poc-zh
 ---

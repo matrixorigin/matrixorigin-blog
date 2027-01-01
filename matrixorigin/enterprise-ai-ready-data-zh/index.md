@@ -5,6 +5,7 @@ description: "一位客户把设备铭牌拍给客服，询问用了十八个月
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: enterprise-ai-ready-data-en
 ---

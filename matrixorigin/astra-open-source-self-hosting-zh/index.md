@@ -5,6 +5,7 @@ description: "一句话总结：Astra 的仓库采用 Apache 2.0 许可并提供
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: astra-open-source-self-hosting-en
 ---

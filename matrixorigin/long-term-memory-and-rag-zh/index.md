@@ -5,6 +5,7 @@ description: "一句话总结：长期记忆与检索增强生成解决的问题
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: long-term-memory-and-rag-en
 ---

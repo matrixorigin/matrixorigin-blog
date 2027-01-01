@@ -5,6 +5,7 @@ description: "人事部门想让新员工自行查询休假规则。现有共享
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: enterprise-knowledge-base-implementation-cost-en
 ---

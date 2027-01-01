@@ -5,6 +5,7 @@ description: "Two replacement sections require on-site service and return shippi
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: document-traceability-common-failures-zh
 ---

@@ -5,6 +5,7 @@ description: "管理不同模型的费用，最实用的办法是保留两本能
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   en: token-usage-inference-costs-en
 ---

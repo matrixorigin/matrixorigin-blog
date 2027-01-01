@@ -29,5 +29,8 @@ jobs:
 
       - run: pnpm install --frozen-lockfile=false
 
+      - name: Test Knowledge Hub topic validation
+        run: pnpm exec tsx --test scripts/validate.test.ts
+
       - name: Validate frontmatter
         run: pnpm validate

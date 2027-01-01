@@ -5,6 +5,7 @@ description: "A design institute wants to search archived drawings on its intern
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   zh: enterprise-private-deployment-selection-zh
 ---

@@ -5,6 +5,7 @@ description: "一句话总结：私有化部署的决策应以数据边界、基
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   en: private-deployment-decisions-en
 ---

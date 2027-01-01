@@ -5,6 +5,7 @@ description: "Store training guides often arrive the evening before a promotion.
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: self-hosted-knowledge-base-implementation-cost-zh
 ---

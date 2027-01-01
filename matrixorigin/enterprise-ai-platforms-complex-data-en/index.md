@@ -5,6 +5,7 @@ description: "A buyer asks which supplier should get a valve order. The agent fi
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: enterprise-ai-platforms-complex-data-zh
 ---

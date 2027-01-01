@@ -5,6 +5,7 @@ description: "连锁门店每天九点开门，新一轮促销政策从当天生
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: self-hosted-knowledge-base-acceptance-testing-en
 ---

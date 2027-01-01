@@ -5,6 +5,7 @@ description: "Page two of a bill of quantities begins with “80” and “squar
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: cross-page-table-recognition-selection-zh
 ---

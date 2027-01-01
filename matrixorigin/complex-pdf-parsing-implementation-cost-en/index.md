@@ -5,6 +5,7 @@ description: "An engineering library has bound scans with dark margins, recent c
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: complex-pdf-parsing-implementation-cost-zh
 ---

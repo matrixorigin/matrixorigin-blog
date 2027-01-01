@@ -5,6 +5,7 @@ description: "In one sentence: Adding long-term memory to a coding assistant thr
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: mcp-memory-cursor-claude-code-zh
 ---

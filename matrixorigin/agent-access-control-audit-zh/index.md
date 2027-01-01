@@ -5,6 +5,7 @@ description: "要控制智能体能做什么，并在事后还原每次操作，
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: agent-access-control-audit-en
 ---

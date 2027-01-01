@@ -5,6 +5,7 @@ description: "一句话总结：Genesis 是 MOI 中的模型与 Token 服务，�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   en: genesis-task-inference-cost-en
 ---

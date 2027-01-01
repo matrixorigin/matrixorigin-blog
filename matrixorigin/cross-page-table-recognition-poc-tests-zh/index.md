@@ -5,6 +5,7 @@ description: "物流公司每天收到多页发货单，第一页最后一行常
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: cross-page-table-recognition-poc-tests-en
 ---

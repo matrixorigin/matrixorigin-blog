@@ -5,6 +5,7 @@ description: "A designer crops a mounting hole from an old drawing to find a bra
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: drawing-fragment-search-zh
 ---

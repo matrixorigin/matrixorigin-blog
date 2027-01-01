@@ -5,6 +5,7 @@ description: "企业同时重视数据治理、模型服务和智能体运行时
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: enterprise-ai-vendor-comparison-en
 ---

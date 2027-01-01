@@ -5,6 +5,7 @@ description: "Astra 侧重共享、自托管的运行与治理，智能体开发
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: astra-langchain-claude-code-en
 ---

@@ -5,6 +5,7 @@ description: "一句话总结：数据与 AI 能力若分散在多套系统中�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: unified-enterprise-data-ai-en
 ---

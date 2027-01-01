@@ -5,6 +5,7 @@ description: "一句话总结：多模态数据治理应覆盖接入、解析、
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: multimodal-data-governance-en
 ---

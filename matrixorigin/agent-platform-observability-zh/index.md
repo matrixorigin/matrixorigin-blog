@@ -5,6 +5,7 @@ description: "AI Agent 平台应具备跨服务的执行轨迹、模型与工具
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: agent-platform-observability-en
 ---

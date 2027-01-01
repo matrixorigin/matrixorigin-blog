@@ -5,6 +5,7 @@ description: "A museum label needs a date from the catalog, a note about repaint
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: document-traceability-selection-zh
 ---

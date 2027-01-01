@@ -5,6 +5,7 @@ description: "维修人员问“新款水泵的排气阀在哪一侧，开机前
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: enterprise-rag-platform-acceptance-testing-en
 ---

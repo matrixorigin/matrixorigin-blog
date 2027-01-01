@@ -5,6 +5,7 @@ description: "In one sentence: Transactions, analytical queries and data version
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: unified-transactions-analytics-versioning-zh
 ---

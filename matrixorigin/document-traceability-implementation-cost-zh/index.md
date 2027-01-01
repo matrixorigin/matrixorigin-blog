@@ -5,6 +5,7 @@ description: "客户问一台设备是否仍享受免费维修。客服在手册
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: document-traceability-implementation-cost-en
 ---

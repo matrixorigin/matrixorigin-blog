@@ -5,6 +5,7 @@ description: "企业应以带预期结果的任务集持续评估智能体的正
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: continuous-agent-evaluation-en
 ---

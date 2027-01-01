@@ -5,6 +5,7 @@ description: "Record each step as a linked unit of work."
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: agent-execution-tracing-zh
 ---

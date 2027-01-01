@@ -5,6 +5,7 @@ description: "A production agent needs consistent identity, least-privilege tool
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: auditable-production-agents-zh
 ---

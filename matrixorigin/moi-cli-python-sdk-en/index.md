@@ -5,6 +5,7 @@ description: "For moi-cli, configure the service endpoint and personal access to
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: moi-cli-python-sdk-zh
 ---

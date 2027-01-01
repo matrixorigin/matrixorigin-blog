@@ -5,6 +5,7 @@ description: "“Why did revenue fall in East China last month?” The answer de
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: business-context-platforms-zh
 ---

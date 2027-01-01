@@ -5,6 +5,7 @@ description: "In one sentence: Investment in elastic compute should be evaluated
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   zh: elastic-compute-inference-efficiency-zh
 ---

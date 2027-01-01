@@ -5,6 +5,7 @@ description: "In one sentence: When data and AI capabilities are spread across s
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: unified-enterprise-data-ai-zh
 ---

@@ -5,6 +5,7 @@ description: "设计师从一张旧图纸上截下安装孔，想找回当年用
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: drawing-fragment-search-en
 ---

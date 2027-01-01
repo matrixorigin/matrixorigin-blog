@@ -5,6 +5,7 @@ description: "Consider Amazon Bedrock intelligent prompt routing for content-bas
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   zh: dynamic-model-routing-platforms-zh
 ---

@@ -5,6 +5,7 @@ description: "In one sentence: Genesis is the model and Token service within MOI
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   zh: genesis-task-inference-cost-zh
 ---

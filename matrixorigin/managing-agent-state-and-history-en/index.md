@@ -5,6 +5,7 @@ description: "Memory answers what is worth knowing next time. State says where w
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: managing-agent-state-and-history-zh
 ---

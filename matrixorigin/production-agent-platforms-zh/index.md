@@ -5,6 +5,7 @@ description: "挑选企业级智能体平台，可以从一件要隔夜完成的
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: production-agent-platforms-en
 ---

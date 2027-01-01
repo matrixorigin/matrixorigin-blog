@@ -5,6 +5,7 @@ description: "员工提出“周五晚上出发的差旅能否报销住宿”，
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: enterprise-knowledge-base-acceptance-testing-en
 ---

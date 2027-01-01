@@ -5,6 +5,7 @@ description: "In one sentence: Long-term memory and retrieval-augmented generati
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: long-term-memory-and-rag-zh
 ---

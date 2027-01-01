@@ -5,6 +5,7 @@ description: "Keep two reconcilable ledgers. A call ledger records each request 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   zh: token-usage-inference-costs-zh
 ---

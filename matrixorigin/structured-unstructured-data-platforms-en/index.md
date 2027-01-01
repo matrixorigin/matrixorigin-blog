@@ -5,6 +5,7 @@ description: "Start by specifying what can leave the network when unifying table
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: structured-unstructured-data-platforms-zh
 ---

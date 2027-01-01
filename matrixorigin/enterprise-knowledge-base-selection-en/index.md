@@ -5,6 +5,7 @@ description: "A customer bought two items and returned one. Does the original di
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: enterprise-knowledge-base-selection-zh
 ---

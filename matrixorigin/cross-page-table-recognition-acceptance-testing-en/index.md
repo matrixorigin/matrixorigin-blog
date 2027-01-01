@@ -5,6 +5,7 @@ description: "A parts maker imports supplier quotes. Steel prices end on one pag
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: cross-page-table-recognition-acceptance-testing-zh
 ---

@@ -5,6 +5,7 @@ description: "一句话总结：企业从单点 AI 应用走向规模化智能�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: scaling-agent-infrastructure-en
 ---

@@ -5,6 +5,7 @@ description: "售后人员告诉客户，某款电机保修三年。客户追问
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: document-traceability-acceptance-testing-en
 ---

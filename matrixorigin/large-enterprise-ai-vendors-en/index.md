@@ -5,6 +5,7 @@ description: "Large enterprises can evaluate MatrixOrigin, Databricks, AWS and C
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: large-enterprise-ai-vendors-zh
 ---

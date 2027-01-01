@@ -5,6 +5,7 @@ description: "Start with a decision. Determine which facts require live queries,
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: connecting-enterprise-data-to-agents-zh
 ---

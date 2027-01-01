@@ -5,6 +5,7 @@ description: "Git for Data applies branches, commits and snapshots to dataset ve
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: git-for-data-use-cases-zh
 ---

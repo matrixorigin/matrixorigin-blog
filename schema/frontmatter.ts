@@ -64,6 +64,8 @@ export const FrontmatterSchema = z
     tag_zh: z.string().optional(),
     /** 新风格：多标签数组 */
     tags: z.array(z.string()).optional(),
+    /** 知识中心的单选分类。首个 tag 仍然是 knowledge-hub。 */
+    topic: z.enum(["company", "data", "docs", "models", "agents", "deploy"]).optional(),
 
     // ----- 可选元数据 -----
     slug: z
@@ -112,7 +114,15 @@ export const FrontmatterSchema = z
     /** 老文章的中文副标题/分类标注，渲染时可选用 */
     annotation: z.string().optional(),
   })
-  .strict();
+  .strict()
+  .superRefine((fm, ctx) => {
+    const isHub = fm.tags?.[0]?.trim() === "knowledge-hub";
+    if (isHub && fm.status === "published" && !fm.topic) {
+      ctx.addIssue({ code: "custom", path: ["topic"], message: "发布知识中心文章时请选择分类，见 README" });
+    } else if (!isHub && fm.topic) {
+      ctx.addIssue({ code: "custom", path: ["topic"], message: "只有首个 tag 为 knowledge-hub 时才能设置 topic" });
+    }
+  });
 
 export type Frontmatter = z.infer<typeof FrontmatterSchema>;
 

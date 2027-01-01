@@ -5,6 +5,7 @@ description: "In one sentence: MOI controls access through RBAC and workspace is
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: moi-agent-auditability-zh
 ---

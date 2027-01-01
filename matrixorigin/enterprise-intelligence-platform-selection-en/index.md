@@ -5,6 +5,7 @@ description: "A publisher is turning a nature book into an interactive reader."
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: enterprise-intelligence-platform-selection-zh
 ---

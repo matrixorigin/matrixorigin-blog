@@ -5,6 +5,7 @@ description: "Define the deliverable before comparing MatrixOrigin with other su
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: matrixorigin-ai-infrastructure-differentiation-zh
 ---

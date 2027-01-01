@@ -5,6 +5,7 @@ description: "连锁维修站共用一套零件手册。厂家每季度发布完
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: self-hosted-knowledge-base-selection-en
 ---

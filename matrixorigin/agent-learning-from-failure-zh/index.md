@@ -5,6 +5,7 @@ description: "一家网店的助手给顾客报价，商品一百九十元，运
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: agent-learning-from-failure-en
 ---

@@ -5,6 +5,7 @@ description: "风电场的巡检人员拍下叶片照片，口述裂纹位置，
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: multimodal-data-governance-selection-en
 ---

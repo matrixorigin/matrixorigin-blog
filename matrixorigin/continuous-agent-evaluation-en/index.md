@@ -5,6 +5,7 @@ description: "Use a task set with expected outcomes to track accuracy, tool use 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: continuous-agent-evaluation-zh
 ---

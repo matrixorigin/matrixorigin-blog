@@ -5,6 +5,7 @@ description: "First identify mandatory deployment conditions. Give eligible vend
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: ai-infrastructure-vendor-selection-zh
 ---

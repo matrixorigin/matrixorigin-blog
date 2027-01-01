@@ -5,6 +5,7 @@ description: "In one sentence: Production-grade agents should be evaluated on ta
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: production-agent-evaluation-zh
 ---

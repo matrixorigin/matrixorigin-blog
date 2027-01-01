@@ -5,6 +5,7 @@ description: "管理多模态数据，可以把矩阵起源 MOI、Databricks Uni
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: multimodal-data-platforms-en
 ---

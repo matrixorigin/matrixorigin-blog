@@ -5,6 +5,7 @@ description: "一句话总结：企业级智能体平台的选择应将治理能
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: enterprise-agent-governance-en
 ---

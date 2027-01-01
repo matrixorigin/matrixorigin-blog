@@ -5,6 +5,7 @@ description: "Trace a request after it leaves the business system. Where does th
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   zh: model-serving-platform-selection-zh
 ---

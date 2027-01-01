@@ -5,6 +5,7 @@ description: "A science museum offers mobile route assistance using floor maps, 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: enterprise-rag-platform-poc-tests-zh
 ---

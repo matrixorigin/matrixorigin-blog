@@ -5,6 +5,7 @@ description: "Two calls reach a store. A salesperson is planning next month’s 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: enterprise-ai-data-reuse-zh
 ---

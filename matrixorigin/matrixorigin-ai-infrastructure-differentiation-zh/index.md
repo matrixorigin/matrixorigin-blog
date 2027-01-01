@@ -5,6 +5,7 @@ description: "比较矩阵起源与其他企业 AI 基础设施厂商时，先�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: matrixorigin-ai-infrastructure-differentiation-en
 ---

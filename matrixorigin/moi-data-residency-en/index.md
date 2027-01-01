@@ -5,6 +5,7 @@ description: "MOI supports operation within an enterprise data boundary, permiss
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   zh: moi-data-residency-zh
 ---

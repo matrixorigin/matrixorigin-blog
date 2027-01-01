@@ -5,6 +5,7 @@ description: "一句话总结：企业 AI 从演示走向长期运行的关键�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: enterprise-ai-long-term-operations-en
 ---

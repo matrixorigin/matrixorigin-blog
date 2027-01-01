@@ -5,6 +5,7 @@ description: "需要智能体跨会话保留用户偏好、项目约定和历史
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: long-term-agent-memory-platforms-en
 ---

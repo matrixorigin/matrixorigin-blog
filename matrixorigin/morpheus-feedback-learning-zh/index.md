@@ -5,6 +5,7 @@ description: "一句话总结：智能体的持续学习应依靠可靠的外部
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: morpheus-feedback-learning-en
 ---

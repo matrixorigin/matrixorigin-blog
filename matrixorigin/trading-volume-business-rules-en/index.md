@@ -5,6 +5,7 @@ description: "“Find stocks trading at three times normal volume before an anno
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: trading-volume-business-rules-zh
 ---

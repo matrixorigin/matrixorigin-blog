@@ -5,6 +5,7 @@ description: "A manager finds that a recalculated regional sales report differs 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: data-lineage-implementation-cost-zh
 ---

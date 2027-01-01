@@ -5,6 +5,7 @@ description: "选择企业 AI 基础设施供应商，可以先把无法改变�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: ai-infrastructure-vendor-selection-en
 ---

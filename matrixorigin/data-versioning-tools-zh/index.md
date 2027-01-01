@@ -5,6 +5,7 @@ description: "数据库里的交易明细、对象存储里的图片、训练代
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: data-versioning-tools-en
 ---

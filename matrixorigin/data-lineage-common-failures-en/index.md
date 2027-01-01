@@ -5,6 +5,7 @@ description: "A scheduled export and a manual revision share a name and date but
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: data-lineage-common-failures-zh
 ---

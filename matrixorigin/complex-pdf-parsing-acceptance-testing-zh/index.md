@@ -5,6 +5,7 @@ description: "工程人员打开设备检修规程时，通常先看适用型号
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: complex-pdf-parsing-acceptance-testing-en
 ---

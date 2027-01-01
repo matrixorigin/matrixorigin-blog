@@ -5,6 +5,7 @@ description: "A mechanic compares a printed procedure with its export. A sidebar
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: complex-pdf-parsing-common-failures-zh
 ---

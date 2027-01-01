@@ -5,6 +5,7 @@ description: "门店培训材料通常在促销开始前一晚定稿。若总部
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: self-hosted-knowledge-base-implementation-cost-en
 ---

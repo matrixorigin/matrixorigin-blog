@@ -5,6 +5,7 @@ description: "长期记忆回答“下次还值得知道什么”，任务状态
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: managing-agent-state-and-history-en
 ---

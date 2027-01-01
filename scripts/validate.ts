@@ -9,9 +9,9 @@
  *   pnpm validate matrixorigin/foo # 只校验某篇
  */
 
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { readdir, stat } from "node:fs/promises";
-import { join, relative, resolve } from "node:path";
+import { dirname, join, relative, resolve } from "node:path";
 import matter from "gray-matter";
 import { FrontmatterSchema } from "../schema/frontmatter.ts";
 
@@ -71,8 +71,18 @@ function validate(file: string): Issue | null {
   // 正文不能为空
   if (!parsed.content.trim()) messages.push("  <content>: 正文为空");
 
-  // 如果声明了 translations，目标 slug 应该存在（先只提示不报错）
-  // TODO: 跨文件引用校验，P2 再加
+  // 翻译可以单独发布。已发布的两种语言在同一分类下展示。
+  if (fm.status === "published" && fm.topic) {
+    for (const slug of Object.values(fm.translations ?? {})) {
+      if (!slug || !/^[a-z0-9-]+$/.test(slug)) continue;
+      const path = join(dirname(file), "..", slug, "index.md");
+      if (!existsSync(path)) continue;
+      const other = FrontmatterSchema.safeParse(matter(readFileSync(path, "utf8")).data);
+      if (other.success && other.data.status === "published" && other.data.topic && other.data.topic !== fm.topic) {
+        messages.push(`  topic: 请与译文 ${slug} 使用相同的知识中心分类`);
+      }
+    }
+  }
 
   return messages.length ? { file, messages } : null;
 }

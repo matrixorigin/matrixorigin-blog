@@ -5,6 +5,7 @@ description: "把 AI Agent 从概念验证推进到生产，先缩小首次上�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: agent-poc-to-production-en
 ---

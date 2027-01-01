@@ -5,6 +5,7 @@ description: "销售主管看着两份同名报表，一份由系统定时导出
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: data-lineage-common-failures-en
 ---

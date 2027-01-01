@@ -5,6 +5,7 @@ description: "Trace the path from candidate evidence to actual input. A retrieve
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: tracing-agent-data-context-zh
 ---

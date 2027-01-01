@@ -5,6 +5,7 @@ description: "连锁书店每天早上要回答几个问题。昨天卖了多少
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: enterprise-intelligence-platform-poc-tests-en
 ---

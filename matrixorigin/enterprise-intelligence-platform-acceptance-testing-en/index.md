@@ -5,6 +5,7 @@ description: "An employee asks an assistant to move a Thursday meeting from an e
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: enterprise-intelligence-platform-acceptance-testing-zh
 ---

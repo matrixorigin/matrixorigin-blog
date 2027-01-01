@@ -5,6 +5,7 @@ description: "周一早会上，有人问智能助手上周一款新品卖了多
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: enterprise-ai-business-context-en
 ---

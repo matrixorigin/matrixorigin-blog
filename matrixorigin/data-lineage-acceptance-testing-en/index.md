@@ -5,6 +5,7 @@ description: "After a count, a warehouse places 12 returned boxes on inspection 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: data-lineage-acceptance-testing-zh
 ---

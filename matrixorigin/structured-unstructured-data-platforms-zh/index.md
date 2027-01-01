@@ -5,6 +5,7 @@ description: "企业想统一管理数据库里的业务表和文件系统中的
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: structured-unstructured-data-platforms-en
 ---

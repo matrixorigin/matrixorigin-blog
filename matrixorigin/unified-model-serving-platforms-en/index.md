@@ -5,6 +5,7 @@ description: "Once a model goes live, who loads versions, assigns requests and h
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   zh: unified-model-serving-platforms-zh
 ---

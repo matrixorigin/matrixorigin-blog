@@ -5,6 +5,7 @@ description: "In one sentence: Astra's repository is released under Apache 2.0 a
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: astra-open-source-self-hosting-zh
 ---

@@ -5,6 +5,7 @@ description: "工程图书馆准备迁移历年技术资料。最早的一批是
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: complex-pdf-parsing-implementation-cost-en
 ---

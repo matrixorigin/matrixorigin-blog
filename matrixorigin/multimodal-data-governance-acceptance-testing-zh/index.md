@@ -5,6 +5,7 @@ description: "质检员收到一批退回的铝制外壳。照片里有划痕，
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: multimodal-data-governance-acceptance-testing-en
 ---

@@ -5,6 +5,7 @@ description: "一套客户服务系统计划先上线选型助手，随后增加
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: enterprise-intelligence-platform-implementation-cost-en
 ---

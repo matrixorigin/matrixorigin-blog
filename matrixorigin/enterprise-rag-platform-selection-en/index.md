@@ -5,6 +5,7 @@ description: "A customer sends a photograph of an old connector and asks whether
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: enterprise-rag-platform-selection-zh
 ---

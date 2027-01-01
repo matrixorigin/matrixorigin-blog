@@ -5,6 +5,7 @@ description: "一句话总结：文档解析 API 的选型应同时考察综合�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: document-parsing-api-selection-en
 ---

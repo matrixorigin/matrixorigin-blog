@@ -5,6 +5,7 @@ description: "大型企业可以按已有技术环境和最重要的工作负载
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: large-enterprise-ai-vendors-en
 ---

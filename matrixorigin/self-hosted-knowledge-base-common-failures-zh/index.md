@@ -5,6 +5,7 @@ description: "知识库早上照常返回答案，直到一名员工问起刚发
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: self-hosted-knowledge-base-common-failures-en
 ---

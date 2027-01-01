@@ -5,6 +5,7 @@ description: "盘点结束后，仓库把一批退回的十二箱零件改为待
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: data-lineage-acceptance-testing-en
 ---

@@ -5,6 +5,7 @@ description: "When an employee asks whether a Friday evening departure qualifies
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: enterprise-knowledge-base-acceptance-testing-zh
 ---

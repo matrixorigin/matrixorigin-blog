@@ -5,6 +5,7 @@ description: "Compare three stacks. MatrixOrigin MOI, Genesis and Astra connect 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: agent-data-model-runtime-platforms-zh
 ---

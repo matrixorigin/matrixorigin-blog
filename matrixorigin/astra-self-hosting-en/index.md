@@ -5,6 +5,7 @@ description: "In one sentence: Astra provides self-hosting instructions with Com
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   zh: astra-self-hosting-zh
 ---

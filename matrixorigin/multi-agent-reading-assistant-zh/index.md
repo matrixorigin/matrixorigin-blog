@@ -5,6 +5,7 @@ description: "小读者读到一半，忽然停了下来。“小狐狸明明找
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: multi-agent-reading-assistant-en
 ---

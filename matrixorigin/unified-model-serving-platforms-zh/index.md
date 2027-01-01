@@ -5,6 +5,7 @@ description: "模型上线后，谁负责加载新版本、分配请求和处理
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   en: unified-model-serving-platforms-en
 ---

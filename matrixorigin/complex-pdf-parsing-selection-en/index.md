@@ -5,6 +5,7 @@ description: "An architectural catalog places a floor plan on the left, material
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: complex-pdf-parsing-selection-zh
 ---

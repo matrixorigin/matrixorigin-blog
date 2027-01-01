@@ -5,6 +5,7 @@ description: "一家门店刚接到两通电话。销售员要给下个月的订
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: enterprise-ai-data-reuse-en
 ---

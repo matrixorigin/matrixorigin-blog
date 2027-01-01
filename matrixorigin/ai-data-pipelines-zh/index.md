@@ -5,6 +5,7 @@ description: "可供 AI 应用使用的数据管道，需要持续把新材料�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: ai-data-pipelines-en
 ---

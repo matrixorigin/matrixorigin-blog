@@ -5,6 +5,7 @@ description: "一句话总结：数据准备投入应以可测的准备质量与
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: data-preparation-investment-en
 ---

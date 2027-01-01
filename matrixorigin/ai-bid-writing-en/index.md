@@ -5,6 +5,7 @@ description: "A bid is 80 percent complete when the bid manager sends back a sin
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: ai-bid-writing-zh
 ---

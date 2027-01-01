@@ -5,6 +5,7 @@ description: "采购员问“这批阀门该向谁下单”，系统找到了最
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: enterprise-ai-platforms-complex-data-en
 ---

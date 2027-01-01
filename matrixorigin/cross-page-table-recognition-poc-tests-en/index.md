@@ -5,6 +5,7 @@ description: "A shipping list can end a page with an item code and continue with
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: cross-page-table-recognition-poc-tests-zh
 ---

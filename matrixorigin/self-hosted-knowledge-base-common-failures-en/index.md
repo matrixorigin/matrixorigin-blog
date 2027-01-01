@@ -5,6 +5,7 @@ description: "Answers still arrive, but a new notice is missing. Synchronisation
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: self-hosted-knowledge-base-common-failures-zh
 ---

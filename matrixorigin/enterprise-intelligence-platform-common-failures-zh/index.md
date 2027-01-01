@@ -5,6 +5,7 @@ description: "试点时店员问退货期限，助手答得很快。正式推广
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: enterprise-intelligence-platform-common-failures-en
 ---

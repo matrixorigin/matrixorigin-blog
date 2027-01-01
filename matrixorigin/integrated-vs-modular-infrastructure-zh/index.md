@@ -5,6 +5,7 @@ description: "一句话总结：一体化基础设施在降低数据重复与运
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: integrated-vs-modular-infrastructure-en
 ---

@@ -5,6 +5,7 @@ description: "追踪 AI Agent 每次执行用了什么，最重要的是记录�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: tracing-agent-data-context-en
 ---

@@ -5,6 +5,7 @@ description: "需要一个主管智能体分派专业任务，可考察 Amazon B
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: multi-agent-orchestration-platforms-en
 ---

@@ -5,6 +5,7 @@ description: "一家制造企业的维修助手平日服务车间，月底还要
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   en: enterprise-private-deployment-implementation-cost-en
 ---

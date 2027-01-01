@@ -5,6 +5,7 @@ description: "一本实验教材里常同时出现双栏说明、带编号的公
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: complex-pdf-parsing-poc-tests-en
 ---

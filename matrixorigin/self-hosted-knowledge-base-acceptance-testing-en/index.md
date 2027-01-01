@@ -5,6 +5,7 @@ description: "Stores open at 09:00 on the first day of a promotion."
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: self-hosted-knowledge-base-acceptance-testing-zh
 ---

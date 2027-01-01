@@ -5,6 +5,7 @@ description: "客服收到一句“客户买了两件，退掉一件，还能享
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: enterprise-knowledge-base-selection-en
 ---

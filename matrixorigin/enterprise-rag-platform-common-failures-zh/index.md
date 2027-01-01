@@ -5,6 +5,7 @@ description: "保修年限找对了，客服却答应免费更换一件明确列
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: enterprise-rag-platform-common-failures-en
 ---

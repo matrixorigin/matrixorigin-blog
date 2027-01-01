@@ -5,6 +5,7 @@ description: "选择企业级模型服务平台，先画出一条请求离开业
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   en: model-serving-platform-selection-en
 ---

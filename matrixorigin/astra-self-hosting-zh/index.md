@@ -5,6 +5,7 @@ description: "一句话总结：Astra 提供自托管部署说明及 Compose 与
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: deploy
 translations:
   en: astra-self-hosting-en
 ---

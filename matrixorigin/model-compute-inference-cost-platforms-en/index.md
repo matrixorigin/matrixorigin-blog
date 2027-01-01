@@ -5,6 +5,7 @@ description: "Model and compute costs often land in separate reports. MatrixOrig
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   zh: model-compute-inference-cost-platforms-zh
 ---

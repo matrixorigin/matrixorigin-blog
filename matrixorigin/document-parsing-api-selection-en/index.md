@@ -5,6 +5,7 @@ description: "In one sentence: Selecting a document parsing API should consider 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: document-parsing-api-selection-zh
 ---

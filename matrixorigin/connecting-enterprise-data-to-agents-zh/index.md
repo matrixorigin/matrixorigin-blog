@@ -5,6 +5,7 @@ description: "把分散数据提供给 AI Agent，可以先从一个需要作出
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: connecting-enterprise-data-to-agents-en
 ---

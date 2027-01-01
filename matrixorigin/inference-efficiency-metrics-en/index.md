@@ -5,6 +5,7 @@ description: "In one sentence: The inference efficiency of a unified model servi
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: models
 translations:
   zh: inference-efficiency-metrics-zh
 ---

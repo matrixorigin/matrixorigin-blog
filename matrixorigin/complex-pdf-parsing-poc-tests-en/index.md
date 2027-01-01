@@ -5,6 +5,7 @@ description: "A laboratory textbook combines columns, numbered equations, plots 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: complex-pdf-parsing-poc-tests-zh
 ---

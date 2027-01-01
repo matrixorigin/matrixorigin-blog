@@ -5,6 +5,7 @@ description: "同时涉及数据库、文件和 AI 应用的数据准备，可�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: enterprise-data-integration-platforms-en
 ---

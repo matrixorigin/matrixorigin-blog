@@ -5,6 +5,7 @@ description: "一句话总结：多智能体编排的收益应与同等调用成
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   en: multi-agent-permissions-and-efficiency-en
 ---

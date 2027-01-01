@@ -5,6 +5,7 @@ description: "图书馆准备给读者提供自助借阅咨询。读者说“这
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: enterprise-knowledge-base-poc-tests-en
 ---

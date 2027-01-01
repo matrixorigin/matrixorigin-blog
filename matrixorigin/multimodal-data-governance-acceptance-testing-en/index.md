@@ -5,6 +5,7 @@ description: "An inspector receives returned aluminium housings."
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   zh: multimodal-data-governance-acceptance-testing-zh
 ---

@@ -5,6 +5,7 @@ description: "The pilot answers questions about return deadlines. At rollout, a 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   zh: enterprise-intelligence-platform-common-failures-zh
 ---

@@ -5,6 +5,7 @@ description: "把跨页表格建成能返回原文的知识库，可以安排三
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: traceable-pdf-knowledge-base-poc-en
 ---

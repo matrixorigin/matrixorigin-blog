@@ -5,6 +5,7 @@ description: "企业要解释智能体为什么做出一次决定，需要分别
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: ai-data-memory-state-auditing-en
 ---

@@ -5,6 +5,7 @@ description: "一句话总结：答案可追溯依赖于在解析与索引阶段
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: tracing-answers-to-documents-en
 ---

@@ -5,6 +5,7 @@ description: "In one sentence: Traceable answers depend on keeping page numbers,
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: tracing-answers-to-documents-zh
 ---

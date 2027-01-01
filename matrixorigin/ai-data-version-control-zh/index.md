@@ -5,6 +5,7 @@ description: "企业 AI 系统需要数据版本控制，因为昨天和今天�
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: data
 translations:
   en: ai-data-version-control-en
 ---

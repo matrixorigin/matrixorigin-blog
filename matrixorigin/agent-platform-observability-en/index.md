@@ -5,6 +5,7 @@ description: "An agent platform needs traces across services, model and tool met
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: agent-platform-observability-zh
 ---

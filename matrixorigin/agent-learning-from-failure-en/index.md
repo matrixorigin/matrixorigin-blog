@@ -5,6 +5,7 @@ description: "A store assistant quotes RMB 190 for an item and leaves out RMB 12
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: agent-learning-from-failure-zh
 ---

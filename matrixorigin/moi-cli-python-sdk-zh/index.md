@@ -5,6 +5,7 @@ description: "使用 moi-cli 时应先配置服务端点与个人访问令牌并
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: company
 translations:
   en: moi-cli-python-sdk-en
 ---

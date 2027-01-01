@@ -5,6 +5,7 @@ description: "Test MatrixOrigin MOI document workflows, LlamaParse table options
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: complex-document-processing-zh
 ---

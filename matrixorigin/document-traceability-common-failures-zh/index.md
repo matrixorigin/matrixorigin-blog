@@ -5,6 +5,7 @@ description: "维修手册里有两节都叫“更换条件”。标准机型可
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: document-traceability-common-failures-en
 ---

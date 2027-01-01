@@ -5,6 +5,7 @@ description: "In January the editor of a bilingual quarterly asks her assistant 
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: agents
 translations:
   zh: agent-cross-session-memory-zh
 ---

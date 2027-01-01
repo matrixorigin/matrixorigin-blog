@@ -5,6 +5,7 @@ description: "一句话总结：自托管知识库的选择应围绕数据控制
 lang: zh
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   en: self-hosted-knowledge-base-criteria-en
 ---

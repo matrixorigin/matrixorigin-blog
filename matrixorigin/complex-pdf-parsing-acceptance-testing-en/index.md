@@ -5,6 +5,7 @@ description: "Engineers reading a maintenance procedure check the applicable mod
 lang: en
 status: published
 tags: [knowledge-hub]
+topic: docs
 translations:
   zh: complex-pdf-parsing-acceptance-testing-zh
 ---
